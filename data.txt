@@ -1,0 +1,247 @@
+<!DOCTYPE html><html lang="en-US"><head>
+        <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+        <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="template" content="Modern Store Modified 1.14">
+
+        <!-- This site is optimized with the Yoast SEO plugin v24.8.1 - https://yoast.com/wordpress/plugins/seo/ -->
+        <title>Test Login | Practice Test Automation</title>
+        <link rel="canonical" href="https://practicetestautomation.com/practice-test-login/">
+        <meta property="og:locale" content="en_US">
+        <meta property="og:type" content="article">
+        <meta property="og:title" content="Test Login | Practice Test Automation">
+        <meta property="og:description" content="This is a simple Login page. Students can use this page to practice writing simple positive and negative LogIn tests. Login functionality is something that…Read MoreTest Login">
+        <meta property="og:url" content="https://practicetestautomation.com/practice-test-login/">
+        <meta property="og:site_name" content="Practice Test Automation">
+        <meta property="article:modified_time" content="2020-09-08T18:34:16+00:00">
+        <meta name="twitter:card" content="summary_large_image">
+        <script type="application/ld+json" class="yoast-schema-graph">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://practicetestautomation.com/practice-test-login/","url":"https://practicetestautomation.com/practice-test-login/","name":"Test Login | Practice Test Automation","isPartOf":{"@id":"https://practicetestautomation.com/#website"},"datePublished":"2020-01-23T22:05:39+00:00","dateModified":"2020-09-08T18:34:16+00:00","breadcrumb":{"@id":"https://practicetestautomation.com/practice-test-login/#breadcrumb"},"inLanguage":"en-US","potentialAction":[{"@type":"ReadAction","target":["https://practicetestautomation.com/practice-test-login/"]}]},{"@type":"BreadcrumbList","@id":"https://practicetestautomation.com/practice-test-login/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://practicetestautomation.com/"},{"@type":"ListItem","position":2,"name":"Test Login"}]},{"@type":"WebSite","@id":"https://practicetestautomation.com/#website","url":"https://practicetestautomation.com/","name":"Practice Test Automation","description":"","publisher":{"@id":"https://practicetestautomation.com/#/schema/person/b8f6670c2b21daaf53aa48dbc7f148b1"},"potentialAction":[{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://practicetestautomation.com/?s={search_term_string}"},"query-input":{"@type":"PropertyValueSpecification","valueRequired":true,"valueName":"search_term_string"}}],"inLanguage":"en-US"},{"@type":["Person","Organization"],"@id":"https://practicetestautomation.com/#/schema/person/b8f6670c2b21daaf53aa48dbc7f148b1","name":"Dmitry Shyshkin","image":{"@type":"ImageObject","inLanguage":"en-US","@id":"https://practicetestautomation.com/#/schema/person/image/","url":"https://i0.wp.com/practicetestautomation.com/wp-content/uploads/2019/10/Logo-1.png?fit=305%2C96&ssl=1","contentUrl":"https://i0.wp.com/practicetestautomation.com/wp-content/uploads/2019/10/Logo-1.png?fit=305%2C96&ssl=1","width":305,"height":96,"caption":"Dmitry Shyshkin"},"logo":{"@id":"https://practicetestautomation.com/#/schema/person/image/"}}]}</script>
+        <!-- / Yoast SEO plugin. -->
+
+
+<link rel="dns-prefetch" href="//stats.wp.com">
+<link rel="dns-prefetch" href="//fonts.googleapis.com">
+<link rel="dns-prefetch" href="//v0.wordpress.com">
+<link rel="preconnect" href="//i0.wp.com">
+<link rel="alternate" type="application/rss+xml" title="Practice Test Automation » Feed" href="https://practicetestautomation.com/feed/">
+<link rel="alternate" type="application/rss+xml" title="Practice Test Automation » Comments Feed" href="https://practicetestautomation.com/comments/feed/">
+                <!-- This site uses the Google Analytics by ExactMetrics plugin v8.4.1 - Using Analytics tracking - https://www.exactmetrics.com/ -->
+                <!-- Note: ExactMetrics is not currently configured on this site. The site owner needs to authenticate with Google Analytics in the ExactMetrics settings panel. -->
+                                        <!-- No tracking code set -->
+                                <!-- / Google Analytics by ExactMetrics -->
+                <script type="text/javascript">
+/* <![CDATA[ */
+window._wpemojiSettings = {"baseUrl":"https:\/\/s.w.org\/images\/core\/emoji\/16.0.1\/72x72\/","ext":".png","svgUrl":"https:\/\/s.w.org\/images\/core\/emoji\/16.0.1\/svg\/","svgExt":".svg","source":{"concatemoji":"https:\/\/practicetestautomation.com\/wp-includes\/js\/wp-emoji-release.min.js?ver=6.8.2"}};
+/*! This file is auto-generated */
+!function(s,n){var o,i,e;function c(e){try{var t={supportTests:e,timestamp:(new Date).valueOf()};sessionStorage.setItem(o,JSON.stringify(t))}catch(e){}}function p(e,t,n){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);var t=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data),a=(e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(n,0,0),new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data));return t.every(function(e,t){return e===a[t]})}function u(e,t){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);for(var n=e.getImageData(16,16,1,1),a=0;a<n.data.length;a++)if(0!==n.data[a])return!1;return!0}function f(e,t,n,a){switch(t){case"flag":return n(e,"\ud83c\udff3\ufe0f\u200d\u26a7\ufe0f","\ud83c\udff3\ufe0f\u200b\u26a7\ufe0f")?!1:!n(e,"\ud83c\udde8\ud83c\uddf6","\ud83c\udde8\u200b\ud83c\uddf6")&&!n(e,"\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f","\ud83c\udff4\u200b\udb40\udc67\u200b\udb40\udc62\u200b\udb40\udc65\u200b\udb40\udc6e\u200b\udb40\udc67\u200b\udb40\udc7f");case"emoji":return!a(e,"\ud83e\udedf")}return!1}function g(e,t,n,a){var r="undefined"!=typeof WorkerGlobalScope&&self instanceof WorkerGlobalScope?new OffscreenCanvas(300,150):s.createElement("canvas"),o=r.getContext("2d",{willReadFrequently:!0}),i=(o.textBaseline="top",o.font="600 32px Arial",{});return e.forEach(function(e){i[e]=t(o,e,n,a)}),i}function t(e){var t=s.createElement("script");t.src=e,t.defer=!0,s.head.appendChild(t)}"undefined"!=typeof Promise&&(o="wpEmojiSettingsSupports",i=["flag","emoji"],n.supports={everything:!0,everythingExceptFlag:!0},e=new Promise(function(e){s.addEventListener("DOMContentLoaded",e,{once:!0})}),new Promise(function(t){var n=function(){try{var e=JSON.parse(sessionStorage.getItem(o));if("object"==typeof e&&"number"==typeof e.timestamp&&(new Date).valueOf()<e.timestamp+604800&&"object"==typeof e.supportTests)return e.supportTests}catch(e){}return null}();if(!n){if("undefined"!=typeof Worker&&"undefined"!=typeof OffscreenCanvas&&"undefined"!=typeof URL&&URL.createObjectURL&&"undefined"!=typeof Blob)try{var e="postMessage("+g.toString()+"("+[JSON.stringify(i),f.toString(),p.toString(),u.toString()].join(",")+"));",a=new Blob([e],{type:"text/javascript"}),r=new Worker(URL.createObjectURL(a),{name:"wpTestEmojiSupports"});return void(r.onmessage=function(e){c(n=e.data),r.terminate(),t(n)})}catch(e){}c(n=g(i,f,p,u))}t(n)}).then(function(e){for(var t in e)n.supports[t]=e[t],n.supports.everything=n.supports.everything&&n.supports[t],"flag"!==t&&(n.supports.everythingExceptFlag=n.supports.everythingExceptFlag&&n.supports[t]);n.supports.everythingExceptFlag=n.supports.everythingExceptFlag&&!n.supports.flag,n.DOMReady=!1,n.readyCallback=function(){n.DOMReady=!0}}).then(function(){return e}).then(function(){var e;n.supports.everything||(n.readyCallback(),(e=n.source||{}).concatemoji?t(e.concatemoji):e.wpemoji&&e.twemoji&&(t(e.twemoji),t(e.wpemoji)))}))}((window,document),window._wpemojiSettings);
+/* ]]> */
+</script>
+
+
+
+<script type="text/javascript" id="nfd-wonder-blocks-utilities-js-after">
+/* <![CDATA[ */
+(()=>{var l=class{constructor({clientId:t,...n}={}){this.options={activeClass:"nfd-wb-animated-in",root:null,rootMargin:"0px",threshold:0,...n}}observeElements(t,n=null,e=!1){if(!("IntersectionObserver"in window)||!t?.length||document.documentElement.classList.contains("block-editor-block-preview__content-iframe"))return;function a(r,i){this._mutationCallback(r,i,n)}let o=new IntersectionObserver(this._handleIntersection.bind(this),this.options),d=new MutationObserver(a.bind(this)),u=new MutationObserver(this._handleClassMutation.bind(this));t.forEach(r=>{let i=r;r.classList.contains("nfd-wb-reveal-right")&&(i=r.parentElement),o.observe(i),e&&(u.observe(i,{attributes:!0,attributeFilter:["class"]}),d.observe(i,{attributes:!0,attributeFilter:["class"]}))})}_handleIntersection(t,n){t.forEach(e=>{e.isIntersecting&&(e.target.classList.add(this.options.activeClass),e.target.querySelectorAll(".nfd-wb-animate").forEach(a=>{a.classList.add(this.options.activeClass)}),n.unobserve(e.target))})}_handleClassMutation(t){t.forEach(n=>{if(n?.type==="attributes"){let e=n.target;e.classList.contains("nfd-wb-animated-in")||e.classList.add("nfd-wb-animated-in")}})}_mutationCallback(t,n,e=null){t.forEach(a=>{if(a?.type==="attributes"){let o=a.target;e&&e===o.getAttribute("data-block")&&(o.getAttribute("data-replay-animation")===null&&(o.setAttribute("data-replay-animation",!0),requestAnimationFrame(()=>{o.removeAttribute("data-replay-animation")})),n.disconnect())}})}};document.addEventListener("DOMContentLoaded",()=>{c()});document.addEventListener("wonder-blocks/toolbar-button-added",()=>{c()});document.addEventListener("wonder-blocks/animation-changed",s=>{let t=s?.detail?.clientId;c(t)});document.addEventListener("wonder-blocks/block-order-changed",()=>{c()});window.onload=function(){c()};function c(s=null){let t=document.body?.classList.contains("block-editor-page")||!!s||document.body?.classList.contains("block-editor-iframe__body"),n=t?document.querySelector(".interface-interface-skeleton__content"):null,e=new l({root:n,threshold:0});requestAnimationFrame(()=>{let a=Array.from(document.getElementsByClassName("nfd-wb-animate"));e.observeElements(a,s,t)})}})();
+/* ]]> */
+</script>
+<script type="text/javascript" src="https://practicetestautomation.com/wp-includes/js/jquery/jquery.min.js?ver=3.7.1" id="jquery-core-js"></script>
+<script type="text/javascript" src="https://practicetestautomation.com/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1" id="jquery-migrate-js"></script>
+<link rel="https://api.w.org/" href="https://practicetestautomation.com/wp-json/"><link rel="alternate" title="JSON" type="application/json" href="https://practicetestautomation.com/wp-json/wp/v2/pages/251"><link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://practicetestautomation.com/xmlrpc.php?rsd">
+<meta name="generator" content="WordPress 6.8.2">
+<link rel="shortlink" href="https://wp.me/PbmoN3-43">
+<link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="https://practicetestautomation.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fpracticetestautomation.com%2Fpractice-test-login%2F">
+<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="https://practicetestautomation.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fpracticetestautomation.com%2Fpractice-test-login%2F&amp;format=xml">
+       
+                <link rel="icon" href="https://i0.wp.com/practicetestautomation.com/wp-content/uploads/2019/10/cropped-5.png?fit=32%2C32&amp;ssl=1" sizes="32x32">
+<link rel="icon" href="https://i0.wp.com/practicetestautomation.com/wp-content/uploads/2019/10/cropped-5.png?fit=192%2C192&amp;ssl=1" sizes="192x192">
+<link rel="apple-touch-icon" href="https://i0.wp.com/practicetestautomation.com/wp-content/uploads/2019/10/cropped-5.png?fit=180%2C180&amp;ssl=1">
+<meta name="msapplication-TileImage" content="https://i0.wp.com/practicetestautomation.com/wp-content/uploads/2019/10/cropped-5.png?fit=270%2C270&amp;ssl=1">
+</head>
+
+<body id="modern-store-modified" class="wp-singular page-template page-template-simple_login page-template-simple_login-php page page-id-251 wp-custom-logo wp-theme-modern-store-modified full-post">
+                        <a class="skip-content" href="#main-container">Press "Enter" to skip to content</a>
+        <div id="overflow-container" class="overflow-container">
+                <div id="max-width" class="max-width">
+                                                <header class="site-header" id="site-header" role="banner">
+                                <div class="header-top">
+                                        <div id="menu-secondary-container" class="menu-secondary-container">
+                                                <div id="menu-secondary" class="menu-container menu-secondary" role="navigation">
+    </div>
+                                        </div>
+                                        <div id="social-icons-container" class="social-icons-container">
+                                                                                        </div>
+                                </div>
+                                <div class="header-middle">
+                                        <div id="title-container" class="title-container">
+                                                <div id="site-title" class="site-title"><a href="https://practicetestautomation.com/" class="custom-logo-link" rel="home"><img width="305" height="96" src="https://i0.wp.com/practicetestautomation.com/wp-content/uploads/2019/10/Logo-1.png?fit=305%2C96&amp;ssl=1" class="custom-logo" alt="Practice Test Automation" decoding="async" srcset="https://i0.wp.com/practicetestautomation.com/wp-content/uploads/2019/10/Logo-1.png?w=305&amp;ssl=1 305w, https://i0.wp.com/practicetestautomation.com/wp-content/uploads/2019/10/Logo-1.png?resize=300%2C94&amp;ssl=1 300w" sizes="(max-width: 305px) 100vw, 305px"></a></div>                                                                                       </div>
+                                                                        </div>
+                                <div class="header-bottom">
+                                        <div id="mobile-menu-container" class="mobile-menu-container">
+                                                <div id="mobile-menu-container-inner">
+                                                        <div id="close-mobile-menu" class="close-mobile-menu">
+                                                                <button>
+                                                                        <svg width="28px" height="28px" viewBox="0 0 28 28" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+                                                                <g stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+                                                                                <g transform="translate(-174.000000, -18.000000)" fill="#FFFFFF">
+                                                                                                <g transform="translate(174.000000, 18.000000)">
+                                                                                                                <rect transform="translate(14.000000, 14.000000) rotate(-45.000000) translate(-14.000000, -14.000000) " x="-4" y="13" width="36" height="2"></rect>
+                                                                                                                <rect transform="translate(14.000000, 14.000000) rotate(45.000000) translate(-14.000000, -14.000000) " x="-4" y="13" width="36" height="2"></rect>
+                                                                                                </g>
+                                                                                </g>
+                                                                </g>
+                                                </svg>                                                          </button>
+                                                        </div>
+                                                        <div id="menu-primary-container" class="menu-primary-container">
+                                                                <div id="menu-primary" class="menu-container menu-primary" role="navigation">
+    <nav class="menu"><ul id="menu-primary-items" class="menu-primary-items"><li id="menu-item-43" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-43"><a href="https://practicetestautomation.com/">Home</a></li>
+<li id="menu-item-20" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-20"><a href="https://practicetestautomation.com/practice/">Practice</a></li>
+<li id="menu-item-21" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-21"><a href="https://practicetestautomation.com/courses/">Courses</a></li>
+<li id="menu-item-19" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-19"><a href="https://practicetestautomation.com/blog/">Blog</a></li>
+<li id="menu-item-18" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-18"><a href="https://practicetestautomation.com/contact/">Contact</a></li>
+</ul></nav></div>
+                                                        </div>
+                                                </div>
+                                        </div>
+                                        <div id="toggle-container" class="toggle-container">
+                                                <button id="toggle-navigation" class="toggle-navigation" name="toggle-navigation" aria-expanded="false">
+                                                        <span class="screen-reader-text">open menu</span>
+                                                        <svg width="36px" height="24px" viewBox="0 0 36 24" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+                                                                <g stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+                                                                                <g transform="translate(-198.000000, -90.000000)" fill="#FFFFFF">
+                                                                                                <g transform="translate(0.000000, 18.000000)">
+                                                                                                                <g transform="translate(0.000000, 60.000000)">
+                                                                                                                                <g transform="translate(141.000000, 12.000000)">
+                                                                                                                                                <g transform="translate(57.000000, 0.000000)">
+                                                                                                                                                                <rect x="0" y="22" width="36" height="2"></rect>
+                                                                                                                                                                <rect x="0" y="11" width="36" height="2"></rect>
+                                                                                                                                                                <rect x="0" y="0" width="36" height="2"></rect>
+                                                                                                                                                </g>
+                                                                                                                                </g>
+                                                                                                                </g>
+                                                                                                </g>
+                                                                                </g>
+                                                                </g>
+                                                </svg>                                          </button>
+                                        </div>
+                                </div>
+                        </header>
+                                                                        <section id="main-container" class="main-container" role="main">
+
+<section id="login">
+        <h2>Test login</h2>
+        <ul>
+                <li>This is a simple Login page. Students can use this page to practice writing simple positive and negative LogIn tests. Login functionality is something that most of the test automation engineers need to automate.</li>
+                <li>Use next credentials to execute Login:
+                <br>Username: <b>student</b>
+                <br>Password: <b>Password123</b>
+                </li>
+        </ul>
+        <div id="form">
+                <div>
+                        <label for="username">Username</label>
+                        <input type="text" name="username" id="username">
+                </div>
+                <div>
+                        <label for="password">Password</label>
+                        <input type="password" name="password" id="password">
+                </div>
+                <button id="submit" class="btn">Submit</button>
+        </div>
+        <div id="error">Your username is invalid!</div>
+        <hr class="wp-block-separator">
+                <h5>Test case 1: Positive LogIn test</h5>
+                <ol>
+                        <li>Open page</li>
+                        <li>Type username <b>student</b> into Username field</li>
+                        <li>Type password <b>Password123</b> into Password field</li>
+                        <li>Push <b>Submit</b> button</li>
+                        <li>Verify new page URL contains <b>practicetestautomation.com/logged-in-successfully/</b></li>
+                        <!-- <li>Verify new page contains text 'Congratulations student. You successfully logged in!'</li> -->
+                        <li>Verify new page contains expected text ('Congratulations' or 'successfully logged in')</li>
+                        <li>Verify button <b>Log out</b> is displayed on the new page</li>
+                </ol>
+                <hr class="wp-block-separator">
+                <h5>Test case 2: Negative username test</h5>
+                <ol>
+                        <li>Open page</li>
+                        <li>Type username <b>incorrectUser</b> into Username field</li>
+                        <li>Type password <b>Password123</b> into Password field</li>
+                        <li>Push <b>Submit</b> button</li>
+                        <li>Verify error message is displayed</li>
+                        <li>Verify error message text is <b>Your username is invalid!</b></li>
+                </ol>
+                <hr class="wp-block-separator">
+                <h5>Test case 3: Negative password test</h5>
+                <ol>
+                        <li>Open page</li>
+                        <li>Type username <b>student</b> into Username field</li>
+                        <li>Type password <b>incorrectPassword</b> into Password field</li>
+                        <li>Push <b>Submit</b> button</li>
+                        <li>Verify error message is displayed</li>
+                        <li>Verify error message text is <b>Your password is invalid!</b></li>
+                </ol>
+        </section>
+        <script>
+                document.addEventListener("DOMContentLoaded", function () {
+                        const username = document.querySelector("#username"),
+                                password = document.querySelector("#password"),
+                                submit = document.querySelector("#submit"),
+                                error = document.querySelector("#error");
+
+                        submit.addEventListener("click", function () {
+                                let us_name = username.value,
+                                        us_pass = password.value;
+
+                                if(us_name == "student" && us_pass == "Password123"){
+                                        window.location.href = "https://practicetestautomation.com/logged-in-successfully";
+                                }else if(us_name == "student" && us_pass != "Password123"){
+                                        error.innerHTML = "Your password is invalid!";
+                                        error.classList.add("show");
+                                        username.value = "";
+                                        password.value = "";
+                                }else{
+                                        error.innerHTML = "Your username is invalid!";
+                                        error.classList.add("show");
+                                        username.value = "";
+                                        password.value = "";
+                                }
+                        })
+                })
+        </script>
+
+</section> <!-- .main-container -->
+
+<footer id="site-footer" class="site-footer" role="contentinfo">
+        <div class="design-credit">
+        <span>
+            © Copyright 2020  <a href="https://practicetestautomation.com/">Practice Test Automation.</a>  All rights reserved  |  <a href="https://practicetestautomation.com/privacy-policy/">Privacy Policy</a>        </span>
+    </div>
+</footer>
+</div><!-- .max-width -->
+</div><!-- .overflow-container -->
+
+
+<script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"\/*"},{"not":{"href_matches":["\/wp-*.php","\/wp-admin\/*","\/wp-content\/uploads\/*","\/wp-content\/*","\/wp-content\/plugins\/*","\/wp-content\/themes\/modern-store-modified\/*","\/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+<script type="text/javascript" id="ct-modern-store-js-js-extra">
+/* <![CDATA[ */
+var objectL10n = {"openMenu":"open menu","closeMenu":"close menu","openChildMenu":"open dropdown menu","closeChildMenu":"close dropdown menu","autoRotateSlider":"","sliderTime":""};
+/* ]]> */
+</script>
+<script type="text/javascript" src="https://practicetestautomation.com/wp-content/themes/modern-store-modified/js/build/production.min.js?ver=6.8.2" id="ct-modern-store-js-js"></script>
+<script type="text/javascript" id="jetpack-stats-js-before">
+/* <![CDATA[ */
+_stq = window._stq || [];
+_stq.push([ "view", JSON.parse("{\"v\":\"ext\",\"blog\":\"167878209\",\"post\":\"251\",\"tz\":\"-4\",\"srv\":\"practicetestautomation.com\",\"j\":\"1:14.5\"}") ]);
+_stq.push([ "clickTrackerInit", "167878209", "251" ]);
+/* ]]> */
+</script>
+<script type="text/javascript" src="https://stats.wp.com/e-202533.js" id="jetpack-stats-js" defer="defer" data-wp-strategy="defer"></script>
+
+
+
+
+
+
+<img src="https://pixel.wp.com/g.gif?v=ext&amp;blog=167878209&amp;post=251&amp;tz=-4&amp;srv=practicetestautomation.com&amp;j=1%3A14.5&amp;host=practicetestautomation.com&amp;ref=&amp;fcp=1928&amp;rand=0.05083977616635971" alt="" width="6" height="5" id="wpstats"></body></html>
