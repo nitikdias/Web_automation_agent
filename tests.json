@@ -1,0 +1,47 @@
+[
+    {
+    "id": 1,
+    "test_name": "login_success",
+    "url": "https://www.saucedemo.com/",
+    "instructions": "Open page, Type username standard_user, Type password secret_sauce, Click login\n"
+  },
+  {
+    "id": 2,
+    "test_name": "login_failed",
+    "url": "https://www.saucedemo.com/",
+    "instructions": "Open page, Type username standard_user, Type password abcd, Click login, Check error message displayed\n"
+  },
+
+    {
+        "id": 3,
+        "test_name": "login_and_click_backpack",
+        "url": "https://www.saucedemo.com/",
+        "instructions": "Open page, Type username standard_user, Type password secret_sauce, Click login, Click on Sauce Labs Backpack\n"
+    },
+    {
+        "id": 4,
+        "test_name": "login_and_logout",
+        "url": "https://www.saucedemo.com/",
+        "instructions": "Open page, Type username standard_user, Type password secret_sauce, Click login, Open Menu, Click Logout\n"
+    },
+    {
+        "id": 5,
+        "test_name": "login,Open_Product,Click_Add_To_Cart",
+        "url": "https://www.saucedemo.com/",
+        "instructions": "Open page, Type username standard_user, Type password secret_sauce, Click login, Click on Sauce Labs Backpack,click on Add to cart\n"
+    },
+    {
+        "id": 6,
+        "test_name": "login,Open_Product,Click_on_Cart",
+        "url": "https://www.saucedemo.com/",
+        "instructions": "Open page, Type username standard_user, Type password secret_sauce, Click login, Click on Sauce Labs Backpack,click on cart\n"
+    },
+     {
+        "id": 7,
+        "test_name": "login,Open_Product,Click_Back",
+        "url": "https://www.saucedemo.com/",
+        "instructions": "Open page, Type username standard_user, Type password secret_sauce, Click login, Click on Sauce Labs Backpack,click on Back to products\n"
+    }
+
+  
+]
